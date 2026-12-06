@@ -12,9 +12,9 @@
       <path d="M31,6.5 C32,4.8 33.7,5 33.8,6.7"/>
     </g>
   </defs>
-  <rect width="44" height="28" rx="4" ry="4" fill="#17615A"/>
-  <use href="#mail" stroke="#FCEBAE" opacity="0.55" filter="url(#glow)"/>
-  <use href="#flourish" stroke="#FCEBAE" opacity="0.55" filter="url(#glow)"/>
-  <use href="#mail" stroke="#1A1A1A"/>
-  <use href="#flourish" stroke="#1A1A1A"/>
+  <rect width="44" height="28" rx="4" ry="4" fill="#6DC4B4"/>
+  <use href="#mail" stroke="#FDF0D4" opacity="0.55" filter="url(#glow)"/>
+  <use href="#flourish" stroke="#FDF0D4" opacity="0.55" filter="url(#glow)"/>
+  <use href="#mail" stroke="#3A0028"/>
+  <use href="#flourish" stroke="#3A0028"/>
 </svg>

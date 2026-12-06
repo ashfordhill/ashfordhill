@@ -17,9 +17,9 @@
       <path d="M49,14 C50.3,13.6 50.7,15 49.4,15.3"/>
     </g>
   </defs>
-  <rect width="64" height="28" rx="4" ry="4" fill="#F54600"/>
-  <use href="#letters" stroke="#FCEBAE" opacity="0.55" filter="url(#glow)"/>
-  <use href="#flourish" stroke="#FCEBAE" opacity="0.55" filter="url(#glow)"/>
-  <use href="#letters" stroke="#1A1A1A"/>
-  <use href="#flourish" stroke="#1A1A1A"/>
+  <rect width="64" height="28" rx="4" ry="4" fill="#FC790C"/>
+  <use href="#letters" stroke="#FDF0D4" opacity="0.55" filter="url(#glow)"/>
+  <use href="#flourish" stroke="#FDF0D4" opacity="0.55" filter="url(#glow)"/>
+  <use href="#letters" stroke="#3A0028"/>
+  <use href="#flourish" stroke="#3A0028"/>
 </svg>
